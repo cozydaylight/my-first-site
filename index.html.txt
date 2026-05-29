@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>我的第一个Netlify网站</title>
+</head>
+<body>
+    <h1> 部署成功啦！</h1>
+    <p>这是我用Netlify上线的第一个网站~</p>
+</body>
+</html>
+
